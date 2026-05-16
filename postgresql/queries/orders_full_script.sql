@@ -1,0 +1,21 @@
+CREATE TABLE orders (
+    order_id VARCHAR(255) NOT NULL,
+    customer_id VARCHAR(255) NOT NULL,
+    order_status VARCHAR(255) NOT NULL,
+    order_purchase_timestamp DATETIME NOT NULL,
+    order_approved_at DATETIME NULL,
+    order_delivered_carrier_date DATETIME NULL,
+    order_delivered_customer_date DATETIME NULL,
+    order_estimated_delivery_date DATETIME NOT NULL
+);
+
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0000', 'seed_customer_0000', 'canceled', '2023-01-01 08:00:00', '2023-01-03 01:00:00', '2023-01-08 01:00:00', '2023-01-16 12:00:00', '2023-01-22 18:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0001', 'seed_customer_0001', 'delivered', '2023-01-02 13:00:00', '2023-01-04 05:00:00', '2023-01-11 03:00:00', '2023-01-17 21:00:00', '2023-01-26 12:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0002', 'seed_customer_0002', 'delivered', '2023-01-03 02:00:00', '2023-01-03 10:00:00', '2023-01-09 06:00:00', '2023-01-16 18:00:00', '2023-01-25 19:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0003', 'seed_customer_0003', 'delivered', '2023-01-04 02:00:00', '2023-01-04 22:00:00', '2023-01-08 09:00:00', '2023-01-15 02:00:00', '2023-01-25 05:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0004', 'seed_customer_0004', 'invoiced', '2023-01-05 17:00:00', '2023-01-06 03:00:00', '2023-01-10 19:00:00', '2023-01-17 16:00:00', '2023-01-30 21:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0005', 'seed_customer_0005', 'canceled', '2023-01-06 10:00:00', '2023-01-07 05:00:00', '2023-01-11 21:00:00', '2023-01-20 06:00:00', '2023-01-27 18:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0006', 'seed_customer_0006', 'delivered', '2023-01-07 18:00:00', '2023-01-09 15:00:00', NULL, NULL, '2023-01-23 18:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0007', 'seed_customer_0007', 'invoiced', '2023-01-08 10:00:00', '2023-01-08 19:00:00', '2023-01-13 13:00:00', '2023-01-21 10:00:00', '2023-01-30 06:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0008', 'seed_customer_0008', 'canceled', '2023-01-09 00:00:00', NULL, NULL, NULL, '2023-01-22 00:00:00');
+INSERT INTO orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) VALUES ('seed_order_0009', 'seed_customer_0009', 'shipped', '2023-01-10 18:00:00', '2023-01-12 03:00:00', '2023-01-17 12:00:00', '2023-01-25 09:00:00', '2023-01-31 16:00:00');
